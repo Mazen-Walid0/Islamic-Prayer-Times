@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./Prayer-Times.css">
+  <title>Islamic Prayer Times</title>
+</head>
+<body>
+
+  <!-- Start Continer -->
+  <div class="container">
+    <h2 class="heder">مواقيت الصلاة</h2>
+    <!-- Start Select country and view date -->
+    <div class="country-and-date">
+      <div class="countries">
+        <label>:اختر الدولة</label>
+        <select class="country">
+          <option value="Egypt">مصر</option>
+          <option value="Saudi Arabia">السعودية</option>
+          <option value="United Arab Emirates">الإمارات</option>
+          <option value="Kuwait">الكويت</option>
+          <option value="Oman">عُمان</option>
+          <option value="Qatar">قطر</option>
+          <option value="Bahrain">البحرين</option>
+          <option value="Jordan">الأردن</option>
+          <option value="Palestine">فلسطين</option>
+          <option value="Iraq">العراق</option>
+          <option value="Syria">سوريا</option>
+          <option value="Lebanon">لبنان</option>
+          <option value="Morocco">المغرب</option>
+          <option value="Algeria">الجزائر</option>
+          <option value="Tunisia">تونس</option>
+          <option value="Libya">ليبيا</option>
+          <option value="Sudan">السودان</option>
+          <option value="Yemen">اليمن</option>
+        </select>
+      </div>
+      <div class="citys">
+        <label>:اختر المدينة</label>
+        <select class="city"></select>
+      </div>
+      <div class="date">
+        <p class="show-country">طنطا</p>
+        <p class="date-hijry">الأربعاء 2 ربيع الثانى 1447 هجريا</p>
+        <p class="date-gregorian">الأربعاء 2 ربيع الثانى 1447 هجريا</p>
+      </div>
+    </div>
+    <!-- End Select country and view date -->
+    <!-- Start Hours -->
+    <div class="hours">
+      <p class="hour"><span>02:53:17</span></p>
+      <p class="rest-prayer">باقى على <span></span></p>
+      <div class="time-prayer">
+        <span class="hour"></span>
+        :
+        <span class="minutes"></span>
+        :
+        <span class="seconds"></span>
+      </div>
+    </div>
+    <!-- End Hours -->
+    <!-- Start Prayer Times Section -->
+    <div class="prayers-wrapper">
+      <!-- Fajr -->
+      <div class="prayer">
+        <img src="./fajr.png" class="icon"> <!-- Fajr Icon -->
+        <span class="name">الفجر</span> <!-- Prayer Name -->
+        <span class="time fajr"></span> <!-- Prayer Time -->
+      </div>
+      
+      <!-- Sunrise -->
+      <div class="prayer">
+        <img src="./sunrise.png" class="icon"> <!-- Sunrise Icon -->
+        <span class="name">الشروق</span>
+        <span class="time sunrise"></span>
+      </div>
+
+      <!-- Dhuhr -->
+      <div class="prayer">
+        <img src="./dhuhr.png" class="icon"> <!-- Dhuhr Icon -->
+        <span class="name">الظهر</span>
+        <span class="time dhuhr"></span>
+      </div>
+
+      <!-- Asr -->
+      <div class="prayer">
+        <img src="./aleasr.png" class="icon"> <!-- Asr Icon -->
+        <span class="name">العصر</span>
+        <span class="time asr"></span>
+      </div>
+
+      <!-- Maghrib -->
+      <div class="prayer">
+        <img src="./sunset.png" class="icon"> <!-- Maghrib Icon -->
+        <span class="name">المغرب</span>
+        <span class="time maghrib"></span>
+      </div>
+
+      <!-- Isha -->
+      <div class="prayer">
+        <img src="./isha.png" class="icon"> <!-- Isha Icon -->
+        <span class="name">العشاء</span>
+        <span class="time isha"></span>
+      </div>
+    </div>
+    <!-- End Prayer Times Section -->
+  </div>
+  <!-- End Continer -->
+  <script src="./node_modules/axios/dist/axios.min.js"></script>
+  <script src="./Prayer-Times.js"></script>
+</body>
+</html>

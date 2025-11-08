@@ -1,0 +1,205 @@
+/*-----------------------------------------
+  Global Box Sizing
+------------------------------------------*/
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/*-----------------------------------------
+  Body Styles
+------------------------------------------*/
+body {
+  font-family: 'Cairo', sans-serif;
+  color: white;
+  background-image: url("./Collector's-photo1.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  backdrop-filter: blur(10px);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+/* Background changes by screen size */
+@media (max-width: 950px) {
+  body {
+    background-image: url("./Collector's-photo2.png");
+  }
+}
+@media (max-width: 650px) {
+  body {
+    background-image: url("./Collector's-photo3.jpg");
+  }
+}
+
+/*-----------------------------------------
+  Main Container
+------------------------------------------*/
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 90%;
+  max-width: 1000px;
+  gap: 25px;
+  text-align: center;
+}
+
+/*-----------------------------------------
+  Header
+------------------------------------------*/
+.heder {
+  font-size: clamp(20px, 4vw, 45px);
+  font-weight: 700;
+}
+
+/*-----------------------------------------
+  Country & Date Section
+------------------------------------------*/
+.country-and-date {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  flex-wrap: wrap;
+  gap: 25px;
+  width: 100%;
+}
+
+.countries,
+.citys {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: start;
+}
+
+.countries label,
+.citys label {
+  font-size: clamp(12px, 2vw, 20px);
+  font-weight: bold;
+}
+
+.countries select,
+.citys select {
+  background-color: rgba(255, 255, 255, 0.5);
+  border: none;
+  outline: none;
+  padding: 5px 8px;
+  border-radius: 4px;
+}
+
+/*-----------------------------------------
+  Date Section
+------------------------------------------*/
+.date {
+  text-align: right;
+  flex: 1;
+}
+
+.show-country {
+  font-size: clamp(18px, 3vw, 25px);
+  color: rgb(138, 200, 250);
+  font-weight: 700;
+}
+
+.date-hijry,
+.date-gregorian {
+  margin-top: 8px;
+  font-size: clamp(11px, 2vw, 15px);
+  font-weight: 600;
+}
+
+/*-----------------------------------------
+  Remaining Prayer Section
+------------------------------------------*/
+.hours {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+  gap: 10px;
+  width: 100%;
+}
+
+.hours .hour,
+.hours .rest-prayer,
+.hours .time-prayer {
+  font-size: clamp(12px, 2vw, 16px);
+}
+
+.rest-prayer span {
+  color: rgb(138, 200, 250);
+  font-weight: 700;
+}
+
+.time-prayer span {
+  background-color: rgba(255, 255, 255, 0.25);
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+/*-----------------------------------------
+  Prayers Grid Section
+------------------------------------------*/
+.prayers-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 20px;
+  width: 100%;
+  direction: rtl;
+}
+
+.prayer {
+  background-color: rgba(255, 255, 255, 0.25);
+  padding: 15px 10px;
+  border-radius: 10px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.prayer .icon {
+  width: clamp(25px, 5vw, 40px);
+  height: clamp(25px, 5vw, 40px);
+}
+
+.prayer .name {
+  font-size: clamp(12px, 2vw, 16px);
+  font-weight: 600;
+}
+
+.prayer .time {
+  font-size: clamp(11px, 2vw, 14px);
+}
+
+/*-----------------------------------------
+  Responsive Tweaks
+------------------------------------------*/
+@media (max-width: 600px) {
+  .country-and-date {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .countries,
+  .citys {
+    align-items: center;
+  }
+
+  .date {
+    text-align: center;
+  }
+
+  .hours {
+    align-items: center;
+    text-align: center;
+  }
+}
